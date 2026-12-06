@@ -183,7 +183,7 @@ page = st.sidebar.radio(
 )
 
 st.sidebar.markdown("---")
-folder = st.sidebar.text_input("Sleeves Folder", value="sleeves")
+folder = st.sidebar.text_input("Sleeves Folder", value=".")
 lookback = st.sidebar.slider("Trailing Lookback (Trades)", 10, 300, 50, 10)
 risk_usd = st.sidebar.slider("Base Risk / Trade ($)", 50, 1000, 200, 25)
 
